@@ -1,5 +1,42 @@
 ﻿const colleges = [
     {
+        id: "umt",
+        name: "University of Montana",
+        city: "Missoula",
+        state: "Montana",
+        type: "Public University",
+        description: "A public university surrounded by mountains, outdoor recreation, and a welcoming college community.",
+        programs: "Forestry, Journalism, Business, Psychology",
+        opportunities: "Outdoor recreation, student clubs, research, internships and Grizzly athletics.",
+        website: "https://www.umt.edu/admissions/",
+        tuition: "https://www.umt.edu/admissions/costs_aid/"
+    },
+    {
+        id: "msu",
+        name: "Montana State University",
+        city: "Bozeman",
+        state: "Montana",
+        type: "Public University",
+        description: "A public research university offering hands-on learning and access to outdoor adventures.",
+        programs: "Engineering, Agriculture, Nursing, Business",
+        opportunities: "Undergraduate research, student organizations, outdoor activities and Bobcat athletics.",
+        website: "https://www.montana.edu/admissions/",
+        tuition: "https://www.montana.edu/financialaid/costofattendance.html"
+    },
+    {
+        id: "uw",
+        name: "University of Washington",
+        city: "Seattle",
+        state: "Washington",
+        type: "Public University",
+        description: "A public research university located in Seattle with diverse academic and career opportunities.",
+        programs: "Computer Science, Engineering, Business, Biology",
+        opportunities: "Research, internships, student clubs, athletics and cultural activities.",
+        website: "https://admit.washington.edu/",
+        tuition: "https://admit.washington.edu/costs/coa/"
+    },
+
+    {
         id: "ucsd",
         name: "UC San Diego",
         city: "La Jolla",
@@ -80,7 +117,7 @@ function displayColleges() {
     const results = colleges.filter(college => {
         const matchesSearch =
             college.name.toLowerCase().includes(searchText) ||
-            college.city.toLowerCase().includes(searchText);
+            (college.city + " " + (college.state || "California")).toLowerCase().includes(searchText);
 
         const matchesType =
             selectedType === "all" ||
@@ -92,7 +129,7 @@ function displayColleges() {
     collegeList.innerHTML = results.map(college => `
         <article class="card">
             <h2>${college.name}</h2>
-            <p>${college.city}, California</p>
+            <p>${college.city}, ${college.state || "California"}</p>
             <p>${college.type}</p>
             <p>${college.description}</p>
             <a class="button"
@@ -123,7 +160,7 @@ if (details) {
         details.innerHTML = `
             <section class="page-heading">
                 <h1>${college.name}</h1>
-                <p>${college.city}, California</p>
+                <p>${college.city}, ${college.state || "California"}</p>
                 <p>${college.type}</p>
             </section>
 
@@ -173,3 +210,4 @@ if (contactForm) {
         contactForm.reset();
     });
 }
+
