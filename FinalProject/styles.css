@@ -197,3 +197,52 @@ footer {
         padding: 40px 20px;
     }
 }
+
+/* Hover Transitions */
+
+.button, button {
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.button:hover, button:hover {
+    background-color: #38674f;
+    transform: scale(1.05);
+}
+
+.card {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(36, 75, 59, 0.15);
+    border-color: #78927b;
+}
+
+nav a {
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #c4deb3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .button, button, .card, nav a {
+        transition: none;
+        transform: none;
+    }
+}
+
+
+.homepage-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
