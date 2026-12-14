@@ -19,7 +19,19 @@
     </header>
 
     <main>
-        <img src="images/college-guide-banner.jpg" class="homepage-banner" alt="College Guide Banner"><section class="hero">
+        <img src="images/college-guide-banner.jpg" class="homepage-banner" alt="College Guide Banner">
+<section class="mascot-welcome" id="college-mascot">
+    <button class="mascot-character" type="button"
+        aria-label="Make the bear wave"
+        onmouseenter="this.classList.remove('waving'); void this.offsetWidth; this.classList.add('waving');"
+        onclick="this.classList.remove('waving'); void this.offsetWidth; this.classList.add('waving');">
+        <span class="mascot-bear" aria-hidden="true">&#128059;</span>
+        <span class="mascot-wave" aria-hidden="true">&#128075;</span>
+    </button>
+    <h2>Welcome, Future Students!</h2>
+    <p>Let your college adventure begin.</p>
+    <small>Hover over me or tap to say hello!</small>
+</section><section class="hero">
     <p>YOUR NEXT CHAPTER STARTS HERE</p>
     <h1>Find Your Future.</h1>
     <p>College? Look no further. Discover the opportunities waiting for you.</p>
@@ -51,15 +63,7 @@
         </article>
     </div>
 </section>
-    <section class="mascot-welcome">
-    <div class="mascot-character" aria-hidden="true">
-        <span class="mascot-bear">&#128059;</span>
-        <span class="mascot-wave">&#128075;</span>
-    </div>
-    <div class="mascot-shirt">COLLEGE GUIDE</div>
-    <h2>Welcome, Future Students!</h2>
-    <p>Your college adventure starts here!</p>
-</section></main>
+    </main>
 
     <footer>
         <h3>College Guide</h3>
@@ -68,6 +72,7 @@
     </footer>
 </body>
 </html>
+
 
 
 

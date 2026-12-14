@@ -303,3 +303,59 @@ nav a:hover {
     }
 }
 
+
+/* Interactive Mascot Animation */
+
+#college-mascot {
+    background: #f7f5ee;
+    text-align: center;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+#college-mascot .mascot-character {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 15px;
+}
+
+#college-mascot .mascot-bear {
+    display: inline-block;
+    font-size: 80px;
+    animation: none;
+}
+
+#college-mascot .mascot-wave {
+    display: inline-block;
+    font-size: 40px;
+    transform-origin: bottom left;
+    animation: none;
+}
+
+#college-mascot .waving .mascot-bear {
+    animation: bearBounce 0.7s ease-in-out 4;
+}
+
+#college-mascot .waving .mascot-wave {
+    animation: bearWave 0.45s ease-in-out 6;
+}
+
+@keyframes bearBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes bearWave {
+    0%, 100% { transform: rotate(-20deg); }
+    50% { transform: rotate(30deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #college-mascot .waving .mascot-bear,
+    #college-mascot .waving .mascot-wave {
+        animation: none;
+    }
+}
+
