@@ -246,3 +246,60 @@ nav a:hover {
     margin-bottom: 25px;
 }
 
+
+/* Animated College Mascot */
+
+.mascot-welcome {
+    text-align: center;
+    background: #dce5d6;
+    padding: 35px 20px;
+    border-radius: 12px;
+}
+
+.mascot-bear {
+    display: inline-block;
+    font-size: 80px;
+    animation: mascotBounce 1.6s ease-in-out 3;
+}
+
+.mascot-wave {
+    display: inline-block;
+    font-size: 40px;
+    transform-origin: bottom left;
+    animation: mascotWave 0.65s ease-in-out 7;
+}
+
+.mascot-shirt {
+    background: #79273c;
+    color: white;
+    font-weight: bold;
+    width: fit-content;
+    padding: 8px 18px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+@keyframes mascotBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes mascotWave {
+    0%, 100% {
+        transform: rotate(-15deg);
+    }
+    50% {
+        transform: rotate(25deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mascot-bear, .mascot-wave {
+        animation: none;
+    }
+}
+
